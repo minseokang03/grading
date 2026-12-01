@@ -1,0 +1,14 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+.pytest_cache/
+
+# Virtual environments (uv venv grading + .venv)
+.venv/
+venv/
+grading/
+
+# guide: exclude local data and secrets (back up separately)
+data/
+*.db
+.env
